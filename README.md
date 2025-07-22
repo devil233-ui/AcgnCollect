@@ -29,7 +29,7 @@ https://unsccn-my.sharepoint.com/:f:/g/personal/233_0601_ml/EnGZoxmzqPBBrlVTjEAM
 
 ## ISLAND
 
-[OD](https://kk55-my.sharepoint.com/:f:/g/personal/devil_kk55_onmicrosoft_com/EkzAwE8zX2BMrThVgX43agoBwW34zijjrIzbsFWzGzl2bA?e=mMdN14)
+[OD]([https://kk55-my.sharepoint.com/:f:/g/personal/devil_kk55_onmicrosoft_com/EkzAwE8zX2BMrThVgX43agoBwW34zijjrIzbsFWzGzl2bA?e=mMdN14](https://unsccn-my.sharepoint.com/:f:/g/personal/233_0601_ml/EueEcLppsXdOq66Z6HRJlrEBiY8ps0XqCrJI7qjpdzdSBA))
 
 ## 朝花夕誓(さよならの朝に約束の花をかざろう)
 
